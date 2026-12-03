@@ -109,15 +109,15 @@ A rounded geometric pixel font for UI, games, and display headers. All-caps ASCI
   <img src="assets/svg/u005E.svg" height="32" alt="^">
 </div>
 
-## Related Projects
-
-- [spacer_goes_fishing](https://github.com/LisoJerz/spacer_goes_fishing) — 2D space-fishing game built with this font (WIP).
-- [spacer_goes_lofting](https://github.com/LisoJerz/spacer_goes_lofting) — ship design editor for **SPACER GOES FISHING** (WIP).
-
 ## Files
 
 * `SpacersVisual.ttf` / `otf/SpacersVisual.otf` — TrueType & OpenType fonts
 * `assets/` — PNG & SVG atlases, individual SVG glyphs, and `font_metrics.json`
+
+## Related Projects
+
+- [spacer_goes_fishing](https://github.com/LisoJerz/spacer_goes_fishing) — 2D space-fishing game built with this font (WIP).
+- [spacer_goes_lofting](https://github.com/LisoJerz/spacer_goes_lofting) — ship design editor for **SPACER GOES FISHING** (WIP).
 
 ## License
 
