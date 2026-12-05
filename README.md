@@ -114,10 +114,14 @@ A rounded geometric pixel font for UI, games, and display headers. All-caps ASCI
 * `SpacersVisual.ttf` / `otf/SpacersVisual.otf` — TrueType & OpenType fonts
 * `assets/` — PNG & SVG atlases, individual SVG glyphs, and `font_metrics.json`
 
+## Planned
+
+* **Keycap icons** — in-game keyboard key prompts in the same rounded pixel style.
+
 ## Related Projects
 
-- [spacer_goes_fishing](https://github.com/LisoJerz/spacer_goes_fishing) — 2D space-fishing game built with this font (WIP).
-- [spacer_goes_lofting](https://github.com/LisoJerz/spacer_goes_lofting) — ship design editor for **SPACER GOES FISHING** (WIP).
+* [spacer_goes_fishing](https://github.com/LisoJerz/spacer_goes_fishing) — 2D space-fishing game built with this font (WIP).
+* [spacer_goes_lofting](https://github.com/LisoJerz/spacer_goes_lofting) — ship design editor for **SPACER GOES FISHING** (WIP).
 
 ## License
 
