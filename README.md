@@ -117,6 +117,7 @@ A rounded geometric pixel font for UI, games, and display headers. All-caps ASCI
 ## Planned
 
 * **Keycap icons** — in-game keyboard key prompts in the same rounded pixel style.
+* **Modifier & special keys** — dedicated keycaps beyond standard alphanumeric characters.
 
 ## Related Projects
 
